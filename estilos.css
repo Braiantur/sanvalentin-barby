@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(270deg, #ff4d6d, #ff8fa3, #ff4d6d);
+    background-size: 600% 600%;
+    animation: bgMove 15s ease infinite;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.section {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    animation: fadeIn 1.2s ease;
+}
+
+.section.active {
+    display: flex;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+    animation: textPop 1s ease;
+}
+
+@keyframes textPop {
+    0% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
+
+p {
+    max-width: 520px;
+    font-size: 19px;
+    line-height: 1.6;
+    animation: fadeIn 1.5s ease;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 40px;
+    font-size: 17px;
+    cursor: pointer;
+    background: white;
+    color: #ff3366;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    animation: pulse 2s infinite;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(255,51,102,0.7); }
+    70% { box-shadow: 0 0 0 20px rgba(255,51,102,0); }
+    100% { box-shadow: 0 0 0 0 rgba(255,51,102,0); }
+}
+
+.buttons {
+    position: relative;
+    height: 140px;
+}
+
+.no {
+    position: absolute;
+}
+
+#countdown, #countdownFinal {
+    font-size: 32px;
+    margin: 20px 0;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px #fff; }
+    to { text-shadow: 0 0 20px #fff; }
+}
+
+/* corazones flotando */
+.heart-float {
+    position: fixed;
+    bottom: -20px;
+    font-size: 18px;
+    animation: floatUp 8s linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    from { transform: translateY(0); opacity: 0.8; }
+    to { transform: translateY(-110vh); opacity: 0; }
+}
+.te-amo {
+    margin-top: 40px;
+    font-size: 52px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 15px rgba(255,255,255,0.9);
+    animation: latido 1.5s infinite, brillo 2.5s infinite alternate;
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    30% { transform: scale(1.15); }
+    60% { transform: scale(1); }
+}
+
+@keyframes brillo {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 30px #ffb3c6; }
+}
+
+/* CERDITOS 🐷 */
+.cerdito {
+    position: fixed;
+    bottom: -40px;
+    font-size: 28px;
+    animation: cerditoSube 9s linear forwards;
+    opacity: 0.9;
+}
+
+@keyframes cerditoSube {
+    from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.9;
+    }
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}

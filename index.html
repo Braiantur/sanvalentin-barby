@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>San Valentín 💘</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<section class="section active" id="portada">
+    <h1>⏳ Falta poquito...</h1>
+    <div id="countdown"></div>
+
+    <p class="romantic">
+        El amor sabe esperar…<br>
+        perdón por hacerte esperar tanto jiji 😅💕
+    </p>
+
+    <button class="btn" onclick="goToSection('mensaje')">Siguiente 💖</button>
+</section>
+
+<section class="section" id="mensaje">
+    <h2>Se acerca San Valentín 💘</h2>
+
+    <p>
+        Mi vida, mi gordita hermosa…<br><br>
+        No hay un solo día que no piense en vos.
+        Cada risa, cada abrazo y cada viaje
+        hace que todo valga la pena.
+    </p>
+
+    <button class="btn" onclick="goToSection('pregunta')">Seguir 💫</button>
+</section>
+
+<section class="section" id="pregunta">
+    <h2>¿Querés ser mi San Valentín? ❤️</h2>
+
+    <div class="buttons">
+        <button class="btn yes" onclick="aceptar()">Sí 💖</button>
+        <button class="btn no" onmouseover="moverNo()">No 💔</button>
+    </div>
+
+    <div id="hearts"></div>
+</section>
+
+<section class="section" id="restaurante">
+    <h2>Tenemos una cita 🍷✨</h2>
+
+    <p>
+        Reservé un lugar especial para nosotros.
+        Que se llama FULÓN. Buscalo antes de elegir.
+        Quiero que sea una noche para recordar 💕
+    </p>
+
+    <div class="buttons">
+        <button class="btn yes" onclick="meEncanta()">
+            Me encanta 😍
+        </button>
+
+        <button class="btn" onclick="elegimosJuntos()">
+            Preferís elegir vos?
+        </button>
+    </div>
+</section>
+
+<section class="section" id="final">
+    <h1>💖 Ya sabía que te iba a gustar 💖</h1>
+    <p>Ahora solo queda esperar a que llegue el día</p>
+    <div id="countdownFinal"></div>
+</section>
+
+<section class="section" id="final-eleccion">
+    <h1>💞 Entonces lo elegimos juntos 💞</h1>
+
+    <p>
+        No importa el lugar,<br>
+        lo importante es que sea con vos 🥰<br><br>
+        Cuando llegues a tu casa,
+        lo elegimos tranquilos ❤️
+    </p>
+
+    <div class="te-amo">
+        TE AMO 🐷💖
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
